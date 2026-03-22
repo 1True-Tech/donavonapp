@@ -1,0 +1,234 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Page background */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#f4f6f8;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Main container */
+.container{
+    max-width:600px;
+    margin:auto;
+    background:rgba(0, 0, 0, 0);
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Header section */
+.header{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.header img{
+  
+    border-radius:30%;
+    /* object-fit:cover; */
+    margin:auto;
+    display:block;
+    cursor:pointer;
+}
+
+
+/* fullscreen view when clicked  */
+
+/* Normal profile image */
+.profile-img{
+    width:150px;
+    height:150px;
+    object-fit:cover;
+    margin:auto;
+    display:block;
+    cursor:pointer;
+    transition: all 0.3s ease;
+    
+}
+
+/* Fullscreen effect */
+.fullscreen-image{
+    border-radius: 0%;
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    width:100vw;   /* full screen width */
+    height:50vh;   /* 50% of screen height */
+    object-fit:contain;
+    z-index:9999;
+    cursor:pointer;
+    /* border-radius:100px; */
+}
+
+
+
+.header h1{
+    font-size:24px;
+    color:#1f2933;
+}
+
+.header p{
+    color:#6b7280;
+}
+
+/* Section titles */
+.section{
+    margin-top:25px;
+}
+
+.section h2{
+    font-size:18px;
+    margin-bottom:10px;
+    border-bottom:1px solid #e5e7eb;
+    padding-bottom:5px;
+}
+
+/* Driver info list */
+.info{
+    list-style:none;
+}
+
+.info li{
+    padding:6px 0;
+    font-size:15px;
+}
+
+/* Buttons */
+.btn{
+    display:block;
+    width:100%;
+    padding:14px;
+    margin-top:12px;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* Primary button */
+.btn-primary{
+    background:#2563eb;
+    color:white;
+    font-weight: ;
+}
+
+.btn-primary:hover{
+    background:#1dd87a;
+}
+
+
+/* CALL DRIVER BUTTON */
+.contact-buttons #callDriver{
+    background:#ffffff;
+    color:rgb(0, 0, 0);
+    border:1px solid rgb(0, 0, 0);
+    background: rgba(255, 255, 255, 0.1); /* semi-transparent glass */
+    backdrop-filter: blur(10px); /* frosted glass effect */
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 20px rgba(6, 6, 6, 0.733); /* pop out shadow */
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    text-align: center;
+    text-decoration: none;    
+}
+
+#callDriver:hover{
+    background:#1dd87a;
+}
+
+/* whatsapp Driver Button*/
+.contact-buttons #whatsappDriver{
+  color: #ffffff; /* WhatsApp green */
+  background: #25D366; /* semi-transparent glass */
+  backdrop-filter: blur(10px); /* frosted glass effect */
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 20px rgba(6, 6, 6, 0.733); /* pop out shadow */
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  text-align: center;
+  text-decoration: none;}
+
+#whatsappDriver:hover{
+    background:#15ba68;
+    color: #ffffff;
+}
+
+
+/* Footer */
+.footer{
+    text-align:center;
+    margin-top:30px;
+    font-size:13px;
+    color:#94a5c2;
+}
+
+/* Mobile Responsive Layout */
+
+@media (max-width: 768px) {
+
+  body{
+    margin:0;
+    padding:0;
+    width:100%;
+  }
+
+  .container{
+    width:100%;
+    max-width:100%;
+    padding:16px;
+    margin:0;
+    box-sizing:border-box;
+  }
+
+  .section{
+    width:100%;
+    margin-bottom:20px;
+  }
+
+  img{
+    width:100%;
+    height:auto;
+    display:block;
+  }
+
+  h1{
+    font-size:24px;
+  }
+
+  h2{
+    font-size:20px;
+  }
+
+  p{
+    font-size:16px;
+  }
+
+  button{
+    width:100%;
+    padding:16px;
+    font-size:18px;
+    margin-top:10px;
+    border-radius:8px;
+  }
+
+  .contact-buttons{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    width:100%;
+  }
+
+}
